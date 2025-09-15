@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToolBar?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<?import javafx.scene.layout.GridPane?>
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="625.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="datastructures2ca1.datastruturesca1.BloodCellController">
+    <children>
+        <ToolBar prefHeight="40.0" prefWidth="625.0">
+            <items>
+                <Button mnemonicParsing="false" onAction="#exitApplication" text="Back" />
+            <TextField fx:id="Red" text="Red Cell Filter R" />
+            <TextField fx:id="Green" text="Red Cell Filter G" />
+            <TextField fx:id="Blue" layoutX="362.0" layoutY="12.0" text="Red Cell Filter B" />
+            <TextField fx:id="Hue" layoutX="372.0" layoutY="22.0" text="White Cell Filter Hue" />
+            <TextField fx:id="Saturation" layoutX="382.0" layoutY="32.0" text="White Cell Filter Sat" />
+            <TextField fx:id="Brightness" layoutX="392.0" layoutY="42.0" text="White Cell Filter Bright" />
+            </items>
+        </ToolBar>
+        <VBox alignment="CENTER" layoutY="40.0" prefHeight="360.0" prefWidth="625.0" spacing="10.0">
+            <children>
+                <HBox alignment="CENTER" prefHeight="362.0" prefWidth="589.0" spacing="10.0">
+                    <children>
+                        <VBox alignment="CENTER" prefHeight="361.0" prefWidth="162.0" spacing="10.0">
+                            <children>
+                                <Label fx:id="Name" text="File Name" wrapText="true">
+                           <font>
+                              <Font size="10.0" />
+                           </font></Label>
+                                <Label fx:id="Size" text="File Size" wrapText="true">
+                           <font>
+                              <Font size="10.0" />
+                           </font></Label>
+                                <Label fx:id="Path" text="File Path" wrapText="true">
+                           <font>
+                              <Font size="10.0" />
+                           </font></Label>
+                                <Label fx:id="ImageSize" text="Image Size" wrapText="true">
+                           <font>
+                              <Font size="10.0" />
+                           </font></Label>
+                                <Label fx:id="BloodCellCount" text="Blood Cell Count" wrapText="true">
+                                    <font>
+                                        <Font size="10.0" />
+                                    </font></Label>
+                                <Label fx:id="WhiteCellCount" text="White Blood Cell Count" wrapText="true">
+                                    <font>
+                                        <Font size="10.0" />
+                                    </font></Label>
+                            </children>
+                        </VBox>
+                        <VBox alignment="CENTER" prefHeight="361.0" prefWidth="162.0" spacing="10.0">
+                            <children>
+                        <TextField fx:id="FilterSize" text="Filter Size" />
+                                <ChoiceBox fx:id="choiceBox" prefWidth="150.0" />
+                                <Button mnemonicParsing="false" onAction="#choiceBoxOptions" text="Confirm" />
+                            </children>
+                        </VBox>
+                        <VBox alignment="CENTER" prefHeight="194.0" prefWidth="385.0" spacing="10.0">
+                            <children>
+                        <Pane fx:id="imagePane" prefHeight="364.0" prefWidth="300.0">
+                           <children>
+                                      <ImageView fx:id="iv1" fitHeight="361.0" fitWidth="350.0" pickOnBounds="true" preserveRatio="true" />
+                           </children>
+                        </Pane>
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</Pane>
